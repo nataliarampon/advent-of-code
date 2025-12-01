@@ -1,3 +1,4 @@
+from twelve.dayTwelve import partOneDay12, partTwoDay12
 from eleven.dayEleven import partOneDay11
 from ten.dayTen import partOneDay10, partTwoDay10
 from nine.dayNine import partOneDay09, partTwoDay09
@@ -42,4 +43,7 @@ if __name__ == "__main__":
     # print(f"Day 10 Part 02: {partTwoDay10('ten/input.txt')}")
 
     # print(f"Day 11 Part 01: {partOneDay11('eleven/input.txt', 25)}")
-    print(f"Day 11 Part 02: {partOneDay11('eleven/input.txt', 75)}")
+    # print(f"Day 11 Part 02: {partOneDay11('eleven/input.txt', 75)}")
+
+    print(f"Day 12 Part 01: {partOneDay12('twelve/input.txt')}")
+    # print(f"Day 12 Part 02: {partTwoDay12('twelve/input.txt')}")
