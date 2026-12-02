@@ -14,4 +14,4 @@ target
 rustc-ice-*.txt
 
 # Do not commit input files
-./src/input/
+src/input/**
